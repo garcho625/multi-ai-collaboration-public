@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "job_id": "00000000-0000-4000-8000-000000000002",
+  "project_id": "autonomous-dev-sample",
+  "mode": "Team",
+  "permission_mode": "Developer",
+  "task_kind": "implement",
+  "complexity": "complex",
+  "approved_input_scope": "project_scoped",
+  "call_budget": 2,
+  "timeout_seconds": 180,
+  "execution": "parallel",
+  "retry": false,
+  "participant_tasks": {
+    "gemini": {
+      "role": "implement",
+      "owned_paths": [
+        "src/math_utils.ps1"
+      ],
+      "instructions": "Create src/math_utils.ps1 with Add-Numbers and Multiply-Numbers functions."
+    },
+    "claude": {
+      "role": "test",
+      "owned_paths": [
+        "tests/math_utils.test.ps1"
+      ],
+      "instructions": "Create tests/math_utils.test.ps1 testing Add-Numbers and Multiply-Numbers contracts."
+    }
+  },
+  "input": "Collaborate on a small PowerShell math utility module. Each worker must only modify its assigned owned_paths.",
+  "allow_claude_developer": true
+}

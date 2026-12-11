@@ -1,0 +1,28 @@
+{
+  "agentMode": "",
+  "toolPermission": "strict",
+  "enableTerminalSandbox": true,
+  "allowNonWorkspaceAccess": false,
+  "modelProvider": "",
+  "useG1Credits": false,
+  "historySize": 0,
+  "disableSlashCommands": true,
+  "statusLine": {
+    "enabled": false
+  },
+  "title": {
+    "enabled": false
+  },
+  "permissions": {
+    "allow": [],
+    "ask": [],
+    "deny": [
+      "read_file(*)",
+      "write_file(*)",
+      "read_url(*)",
+      "execute_url(*)",
+      "command(*)",
+      "mcp(*)"
+    ]
+  }
+}

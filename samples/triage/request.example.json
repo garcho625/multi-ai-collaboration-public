@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "job_id": "00000000-0000-4000-8000-000000000001",
+  "project_id": "synthetic-triage",
+  "mode": "Auto",
+  "task_kind": "general",
+  "complexity": "complex",
+  "approved_input_scope": "synthetic",
+  "call_budget": 2,
+  "timeout_seconds": 90,
+  "execution": "parallel",
+  "retry": false,
+  "input": "In a synthetic trial, A detects 80 of 100 urgent cases and marks 10 of 100 non-urgent cases urgent. B detects 90 and marks 25 non-urgent cases urgent. Production urgency is 10%, a miss costs 20, and a false alarm costs 1. Compare expected costs per 1,000 cases and calculate the break-even miss cost."
+}

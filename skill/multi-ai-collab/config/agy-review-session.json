@@ -1,0 +1,28 @@
+{
+  "agentMode": "",
+  "toolPermission": "request-review",
+  "enableTerminalSandbox": true,
+  "allowNonWorkspaceAccess": false,
+  "modelProvider": "",
+  "useG1Credits": false,
+  "historySize": 0,
+  "disableSlashCommands": true,
+  "statusLine": {
+    "enabled": false
+  },
+  "title": {
+    "enabled": false
+  },
+  "permissions": {
+    "allow": [],
+    "ask": [],
+    "deny": [
+      "write_file(*)",
+      "read_url(*)",
+      "execute_url(*)",
+      "download_url(*)",
+      "command(*)",
+      "mcp(*)"
+    ]
+  }
+}

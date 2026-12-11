@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "project_id": "synthetic-triage",
+  "enabled": false,
+  "models": [
+    "gemini",
+    "claude"
+  ],
+  "max_calls": 3,
+  "allow_parallel": true,
+  "allow_retry": false
+}

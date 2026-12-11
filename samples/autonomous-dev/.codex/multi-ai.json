@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "project_id": "autonomous-dev-sample",
+  "enabled": false,
+  "default_permission_mode": "Developer",
+  "allowed_permission_modes": [
+    "Advisory",
+    "Review",
+    "Developer"
+  ],
+  "models": [
+    "gemini",
+    "claude"
+  ],
+  "max_calls": 3,
+  "allow_parallel": true,
+  "allow_retry": false,
+  "worktree": "required_for_parallel",
+  "branch_prefix": "collab/",
+  "allowed_paths": [
+    "src/**",
+    "tests/**"
+  ],
+  "protected_paths": [
+    ".git/**",
+    ".codex/**",
+    "*.env*"
+  ],
+  "allow_project_extensions": true
+}

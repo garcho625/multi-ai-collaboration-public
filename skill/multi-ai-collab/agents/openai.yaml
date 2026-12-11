@@ -1,0 +1,6 @@
+interface:
+  display_name: "멀티 AI 협업"
+  short_description: "Codex가 승인된 Gemini·Claude 독립 검토를 계획합니다"
+  default_prompt: "$multi-ai-collab으로 필요한 외부 검토와 전달 자료를 계획해 줘."
+policy:
+  allow_implicit_invocation: false

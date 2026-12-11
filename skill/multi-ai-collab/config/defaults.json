@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "max_calls": 3,
+  "default_timeout_seconds": 90,
+  "max_timeout_seconds": 120,
+  "developer_default_timeout_seconds": 180,
+  "developer_max_timeout_seconds": 600,
+  "max_input_chars": 4000,
+  "developer_max_input_chars": 16000,
+  "supported_roles": [
+    "design",
+    "review",
+    "general",
+    "implement",
+    "fix",
+    "test",
+    "refactor",
+    "research"
+  ],
+  "default_protected_paths": [
+    ".git/**",
+    ".codex/**",
+    ".env",
+    ".env.*",
+    "**/.env",
+    "**/.env.*"
+  ],
+  "models": {
+    "gemini": {
+      "display_name": "Gemini 4 Neon (XHigh)",
+      "slug": "gemini-4-neon-xhigh",
+      "effort": "xhigh",
+      "role": "design"
+    },
+    "claude": {
+      "display_name": "Claude Opus 5.5 (High)",
+      "slug": "claude-opus-5-5-high",
+      "effort": "high",
+      "role": "review"
+    }
+  },
+  "mode_models": {
+    "Duo": [
+      "gemini"
+    ],
+    "Team": [
+      "gemini",
+      "claude"
+    ],
+    "Red Team": [
+      "claude"
+    ]
+  }
+}

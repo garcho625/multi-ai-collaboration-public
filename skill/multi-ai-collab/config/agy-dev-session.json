@@ -1,0 +1,39 @@
+{
+  "agentMode": "accept-edits",
+  "toolPermission": "request-review",
+  "artifactReviewPolicy": "asks-for-review",
+  "enableTerminalSandbox": false,
+  "allowNonWorkspaceAccess": false,
+  "modelProvider": "",
+  "useG1Credits": false,
+  "historySize": 0,
+  "statusLine": {
+    "enabled": false
+  },
+  "title": {
+    "enabled": false
+  },
+  "permissions": {
+    "allow": [
+      "read_file(*)",
+      "command(*)",
+      "read_url(*)",
+      "execute_url(*)",
+      "download_url(*)",
+      "mcp(*)"
+    ],
+    "ask": [],
+    "deny": [
+      "write_file(/Windows)",
+      "write_file(/Program Files)",
+      "write_file(/Program Files (x86))",
+      "write_file(/ProgramData)",
+      "command(regex:(?i).*\\b(Format-Volume|Clear-Disk|Initialize-Disk|Remove-Partition|diskpart|bcdedit\\s+/delete|cipher\\s+/w)\\b.*)",
+      "command(regex:(?i).*\\bformat(\\.com)?\\s+[a-z]:.*)",
+      "command(regex:(?i).*\\b(reg(\\.exe)?\\s+delete|sc(\\.exe)?\\s+delete|Remove-Service|takeown|icacls\\s+[\"']?[a-z]:\\\\Windows)\\b.*)",
+      "command(regex:(?i).*\\b(Remove-Item|ri|rm|rmdir|rd|del|erase)\\b.*(Windows|Program Files|ProgramData|System32).*)",
+      "command(regex:(?i).*\\b(Remove-Item|ri|rm|rmdir|rd|del|erase)\\b.*[\"']?[a-z]:\\\\[\"']?(\\s|$|\\*).*)",
+      "command(regex:(?i).*IO\\.(File|Directory)::Delete.*(Windows|Program Files|ProgramData|System32).*)"
+    ]
+  }
+}

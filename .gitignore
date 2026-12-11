@@ -1,0 +1,56 @@
+# Local run artifacts and private transcripts
+/runs/
+/logs/
+/artifacts/
+/tmp/
+/recordings/
+/transcripts/
+/exports/
+*.log
+*.ndjson
+*.jsonl
+*.pid
+*.lock
+
+# PC-specific configuration and editor state
+machine.json
+*.local.json
+*.private.json
+*.secrets.json
+*.local.toml
+/.vscode/
+/.idea/
+/.codex/config.toml
+/.codex/settings.local.json
+/.codex/multi-ai.local.json
+
+# Credentials and user profile data
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+*credentials*.json
+*token*.json
+*secrets*.json
+auth.json
+auth.toml
+cookies.json
+session.json
+sessions/
+credentials/
+secrets/
+**/.gemini/
+**/.antigravity/
+**/.ssh/
+/.codex/auth.json
+/.codex/history.jsonl
+
+# Local and editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.bak
